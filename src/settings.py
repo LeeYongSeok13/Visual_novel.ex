@@ -1,0 +1,27 @@
+# 화면 설정
+WIDTH = 1280
+HEIGHT = 720
+FPS = 60
+
+# 기본 색상
+BACKGROUND_COLOR = (25, 25, 35)
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+GRAY = (150, 150, 150)
+
+# 버튼 색상
+BUTTON_COLOR = (48, 48, 66)
+BUTTON_HOVER_COLOR = (85, 85, 112)
+BUTTON_BORDER_COLOR = (100, 100, 120)
+
+# 버튼 크기
+BUTTON_WIDTH = 320
+BUTTON_HEIGHT = 55
+BUTTON_GAP = 15
+BUTTON_RADIUS = 6
+
+# 타이틀
+TITLE = "모항 고등학교 학창생활"
+
+# 버전
+VERSION = "0.10"
