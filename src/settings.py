@@ -1,3 +1,5 @@
+from pathlib import Path
+
 # 화면 설정
 WIDTH = 1280
 HEIGHT = 720
@@ -21,7 +23,46 @@ BUTTON_GAP = 15
 BUTTON_RADIUS = 6
 
 # 타이틀
-TITLE = "모항 고등학교 학창생활"
+TITLE = "Visual Novel"
 
 # 버전
 VERSION = "0.10"
+
+# 대사창 설정
+DIALOGUE_WIDTH = 1200
+DIALOGUE_HEIGHT = 180
+DIALOGUE_MARGIN = 40
+DIALOGUE_PADDING = 25
+
+# 대사창 색상
+DIALOGUE_COLOR = (35, 35, 50)
+DIALOGUE_BORDER_COLOR = (100, 100, 120)
+SPEAKER_COLOR = (180, 200, 255)
+
+# 대사 폰트 크기
+DIALOGUE_FONT_SIZE = 36
+SPEAKER_FONT_SIZE = 32
+
+# 프로젝트 경로 설정
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# 리소스 경로
+ASSETS_DIR = BASE_DIR / "assets"
+DATA_DIR = BASE_DIR / "data"
+
+# 이미지 경로
+IMAGES_DIR = ASSETS_DIR / "images"
+BACKGROUNS_DIR = IMAGES_DIR / "backgrounds"
+CHARACTERS_DIR = IMAGES_DIR / "characters"
+UI_DIR = IMAGES_DIR / "ui"
+
+# 오디오 경로
+AUDIO_DIR = ASSETS_DIR / "audio"
+BGM_DIR = AUDIO_DIR / "bgm"
+SE_DIR = AUDIO_DIR / "se"
+
+# 폰트 경로
+FONTS_DIR = ASSETS_DIR / "fonts"
+
+# 스토리 파일 경로
+STORY_FILE = DATA_DIR / "story.json"

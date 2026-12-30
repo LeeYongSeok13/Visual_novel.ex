@@ -1,0 +1,31 @@
+{
+    "chapter": 1,
+    "title": "A New Beginning",
+    "dialogues": [
+        {
+            "id": "dialogue_001",
+            "speaker": "Narrator",
+            "text": "It was an ordinary morning."
+        },
+        {
+            "id": "dialogue_002",
+            "speaker": "Narrator",
+            "text": "I was walking along the familiar street."
+        },
+        {
+            "id": "dialogue_003",
+            "speaker": "Yuna",
+            "text": "Hey! Long time no see."
+        },
+        {
+            "id": "dialogue_004",
+            "speaker": "Player",
+            "text": "Yuna? Is that really you?"
+        },
+        {
+            "id": "dialogue_005",
+            "speaker": "Yuna",
+            "text": "Of course! How have you been?"
+        }
+    ]
+}

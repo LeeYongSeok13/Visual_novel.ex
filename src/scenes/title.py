@@ -58,7 +58,9 @@ class TitleScene:
             if button.is_clicked(event):
 
                 if button.text == "NEW GAME":
-                    print("New Game")
+                    from src.scenes.story import StoryScene
+
+                    self.game.change_scene(StoryScene(self.game))
 
                 elif button.text == "LOAD GAME":
                     print("Load Game")
