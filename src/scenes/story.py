@@ -1,6 +1,7 @@
 import pygame
 
 
+from src.ui.text import draw_wrapped_text
 from src.dialogue import Dialogue
 from src.story_loader import StoryLoader
 from src.ui.button import Button
@@ -19,6 +20,8 @@ from src.settings import (
     SPEAKER_COLOR,
     DIALOGUE_FONT_SIZE,
     SPEAKER_FONT_SIZE,
+    FONT_FILE,
+    DIALOGUE_LINE_GAP
 )
 
 
@@ -29,14 +32,19 @@ class StoryScene:
 
         # 폰트 설정
         self.dialogue_font = pygame.font.Font(
-            None, DIALOGUE_FONT_SIZE
+            str(FONT_FILE),
+            DIALOGUE_FONT_SIZE,
         )
 
         self.speaker_font = pygame.font.Font(
-            None, SPEAKER_FONT_SIZE
+            str(FONT_FILE),
+            DIALOGUE_FONT_SIZE,
         )
 
-        self.button_font = pygame.font.Font(None, 28)
+        self.button_font = pygame.font.Font(
+            str(FONT_FILE),
+            24,
+        )
 
         # 뒤로가기 버튼
         self.back_button = Button(
@@ -138,18 +146,34 @@ class StoryScene:
 
         # 모든 대사가 종료된 경우
         if current is None:
-            speaker = "SYSTEM"
-            text = "End of story."
+            speaker = "시스템"
+            text = "이야기가 종료되었습니다."
 
         else:
             speaker = current["speaker"]
             text = current["text"]
+
+        # 텍스트 시작 좌표
+        text_x = self.dialogue_rect.x + DIALOGUE_PADDING
+        text_y = self.dialogue_rect.y + DIALOGUE_PADDING
 
         # 화자 이름 생성
         speaker_surface = self.speaker_font.render(
             speaker,
             True,
             SPEAKER_COLOR,
+        )
+
+        # 화자 이름 출력
+        screen.blit(
+            speaker_surface,
+            (text_x, text_y),
+        )
+
+        # 대사 최대 너비 계산
+        max_width = (
+            self.dialogue_rect.width
+            - DIALOGUE_PADDING * 2
         )
 
         # 대사 텍스트 생성
@@ -159,20 +183,16 @@ class StoryScene:
             WHITE,
         )
 
-        # 텍스트 시작 좌표
-        text_x = self.dialogue_rect.x + DIALOGUE_PADDING
-        text_y = self.dialogue_rect.y + DIALOGUE_PADDING
-
-        # 화자 이름 출력
-        screen.blit(
-            speaker_surface,
-            (text_x, text_y),
-        )
-
-        # 대사 출력
-        screen.blit(
-            text_surface,
-            (text_x, text_y + 45),
+        # 자동 줄바꿈 대사 출력
+        draw_wrapped_text(
+            screen=screen,
+            text=text,
+            font=self.dialogue_font,
+            color=WHITE,
+            x=text_x,
+            y=text_y + 45,
+            max_width=max_width,
+            line_gap=DIALOGUE_LINE_GAP,
         )
 
         # 다음 대사 안내

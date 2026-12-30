@@ -1,31 +1,36 @@
 {
     "chapter": 1,
-    "title": "A New Beginning",
+    "title": "새로운 시작",
     "dialogues": [
         {
             "id": "dialogue_001",
-            "speaker": "Narrator",
-            "text": "It was an ordinary morning."
+            "speaker": "나레이션",
+            "text": "평소와 다름없는 어느 날 아침이었다."
         },
         {
             "id": "dialogue_002",
-            "speaker": "Narrator",
-            "text": "I was walking along the familiar street."
+            "speaker": "나레이션",
+            "text": "나는 익숙한 거리를 천천히 걷고 있었다."
         },
         {
             "id": "dialogue_003",
-            "speaker": "Yuna",
-            "text": "Hey! Long time no see."
+            "speaker": "유나",
+            "text": "안녕! 정말 오랜만이네."
         },
         {
             "id": "dialogue_004",
-            "speaker": "Player",
-            "text": "Yuna? Is that really you?"
+            "speaker": "주인공",
+            "text": "유나? 네가 여기는 어쩐 일이야?"
         },
         {
             "id": "dialogue_005",
-            "speaker": "Yuna",
-            "text": "Of course! How have you been?"
+            "speaker": "유나",
+            "text": "오랜만에 만나서 정말 반가워. 그동안 어떻게 지냈는지 궁금했어. 혹시 오늘 오후에 시간이 괜찮다면 나랑 같이 근처에 있는 카페에 가지 않을래?"
+        },
+        {
+            "id": "dialogue_006",
+            "speaker": "주인공",
+            "text": "좋아.\n마침 나도 시간이 남았거든."
         }
     ]
 }

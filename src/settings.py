@@ -30,7 +30,7 @@ VERSION = "0.10"
 
 # 대사창 설정
 DIALOGUE_WIDTH = 1200
-DIALOGUE_HEIGHT = 180
+DIALOGUE_HEIGHT = 220
 DIALOGUE_MARGIN = 40
 DIALOGUE_PADDING = 25
 
@@ -40,8 +40,8 @@ DIALOGUE_BORDER_COLOR = (100, 100, 120)
 SPEAKER_COLOR = (180, 200, 255)
 
 # 대사 폰트 크기
-DIALOGUE_FONT_SIZE = 36
-SPEAKER_FONT_SIZE = 32
+DIALOGUE_FONT_SIZE = 28
+SPEAKER_FONT_SIZE = 26
 
 # 프로젝트 경로 설정
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -63,6 +63,12 @@ SE_DIR = AUDIO_DIR / "se"
 
 # 폰트 경로
 FONTS_DIR = ASSETS_DIR / "fonts"
+
+# 폰트 파일 경로
+FONT_FILE = FONTS_DIR / "Pretendard-Regular.ttf"
+
+# 대사 줄 간격
+DIALOGUE_LINE_GAP = 8
 
 # 스토리 파일 경로
 STORY_FILE = DATA_DIR / "story.json"
